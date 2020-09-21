@@ -1,5 +1,7 @@
 There are about 75+ options to play with. Some of the most important ones demonstrated here. For all the available options, please read the section _Options_ in the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf). 
 
+To learn more, on how to set up `macros` and other advanced use cases on how to make the most of `qkw`, please consult the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf)
+
 The core option set 
 * add
 * delete
@@ -128,5 +130,3 @@ cd2 m
 # will run your the tagged lss commands
 runfast lss 
 ```
-
-To learn more, on how to set up `macros` and other advanced use cases on how to use `qkw`, please consult the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf)
