@@ -130,3 +130,12 @@ cd2 m
 # will run your the tagged lss commands
 runfast lss 
 ```
+
+Search for information by tag
+```bash
+# "cmd" tables
+qkw -sC <regex>
+
+# "dir" tables
+qkw -sD <regex>
+```
