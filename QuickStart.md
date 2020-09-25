@@ -92,8 +92,8 @@ qkw -C -mf cmdinput.data
 qkw -C -df cmdinput.data
 
 # same operations work for dir tables, but with different format
-# NOTE: -gettemplate option doesn't work for dir tables
 # since the format is "label:directory_path", one per line
+# NOTE: -gettemplate option doesn't work for dir tables
 qkw -D -if dirinput.data
 qkw -D -mf dirinput.data
 qkw -D -df dirinput.data
