@@ -1,4 +1,4 @@
-There are about 75+ options to play with. Some of the most important ones demonstrated here. For all the available options, please read the section _Options_ in the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf). 
+There are about 75+ options to play with. Some of the most important ones demonstrated here. For all the available options, please read the section **_Options_** in the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf) or the **man** pages after installation. 
 
 To learn more, on how to set up `macros` and other advanced use cases on how to make the most of `qkw`, please consult the [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf)
 
