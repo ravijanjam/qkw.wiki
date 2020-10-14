@@ -4,6 +4,9 @@
 
 It's hard to remember all the options for code especially during development phase. **qkw** helps document them like man pages. 
 
+<a id="code-tmpl"></a>
+Get the empty template file 
+
 ```bash
 qkw -gettemplate cmd.data
 vi cmd.data
@@ -42,6 +45,8 @@ qkw -gC myscript.help
 ## Snapshot `stdout`/`stderr`
 
 The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues. In case they are saved elsewhere, a note could be quickly added referring their path. 
+
+Get the template file <a href="#code-tmpl">[ref]</a>
 
 ```
 label:
