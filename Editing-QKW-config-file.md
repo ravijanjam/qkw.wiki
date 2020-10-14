@@ -28,6 +28,6 @@ dir:
 
 As you can see, `C0,D0` are the insert tables for the types _C_ and _D_ respectively. A maximum of four databases could be added and with unlimited number of tables. For illustration, only 2 databases are considered here. 
 
-The insert table is the one actively edited whenever information is added. The rest of them are used for search, and retrieval. Also, note since D0,C0 are in both insert, and search so that the most recently added information becomes searchable. 
+The insert table is the one actively edited whenever information is added. The rest of them are used for search, and retrieval. Also, note since `D0,C0` are in both insert, and search so that the most recently added information becomes searchable. 
 
 If you prefer to have more organization, then depending on the workflow you have adopted, you can switch config files easily using qkw.  
