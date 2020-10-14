@@ -30,4 +30,17 @@ As you can see, `C0,D0` are the insert tables for the types _C_ and _D_ respecti
 
 The insert table is the one actively edited whenever information is added. The rest of them are used for search, and retrieval. Also, note since `D0,C0` are in both insert, and search so that the most recently added information becomes searchable. 
 
-If you prefer to have more organization, then depending on the workflow you have adopted, you can switch config files easily using qkw.  
+If you have more than one configuration, you can switch config files easily using _qkw_ as follows
+
+```bash
+qkw -iC cfg.1:"export QKW_CONFIG=/path/to/cfg/cfg.1"
+qkw -iC cfg.2:"export QKW_CONFIG=/path/to/cfg/cfg.2"
+qkw -iC cfg.3:"export QKW_CONFIG=/path/to/cfg/cfg.3"
+```
+
+The configuration files could be easily swapped by using the bash macros [[manual]](https://github.com/ravijanjam/qkw/blob/master/docs/qkw-manual.pdf)
+
+```bash
+rfs cfg.1
+rfs cfg.2
+```
