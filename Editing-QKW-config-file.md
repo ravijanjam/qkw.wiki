@@ -30,6 +30,8 @@ As you can see, `C0,D0` are the insert tables for the types _C_ and _D_ respecti
 
 The insert table is the one actively edited whenever information is added. The rest of them are used for search, and retrieval. Also, note since `D0,C0` are in both insert, and search so that the most recently added information becomes searchable. 
 
+<hr>
+
 If you have more than one configuration, you can switch config files easily using _qkw_ as follows
 
 ```bash
