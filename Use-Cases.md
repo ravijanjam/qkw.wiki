@@ -36,3 +36,29 @@ To retrieve the data i.e. read the help-string
 ```bash
 qkw -gC myscript.help
 ```
+
+<br>
+
+## Snapshot `stdout`/`stderr`
+
+The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues. In case they are saved elsewhere, a note could be quickly added referring their path. 
+
+```
+label:
+nvidia.issue.1
+
+value:
+docker run --gpus all nvidia/cuda:10.0-base nvidia-smi
+
+docker: Error response from daemon: OCI runtime create failed: 
+container_linux.go:346: starting container process caused "process_linux.go:449: 
+container init caused \"process_linux.go:432:
+running prestart hook 0 caused \\\"error running hook: exit status 1, stdout: , 
+stderr: nvidia-container-cli: detection error: driver error: failed to process request\\\\n\\\"\"": unknown.
+ERRO[0000] error waiting for container: context canceled 
+
+expl:
+Ref: https://github.com/NVIDIA/nvidia-docker/issues/1114
+```
+
+
