@@ -32,6 +32,8 @@ The insert table is the one actively edited whenever information is added. The r
 
 <hr>
 
+### Switch Config Files
+
 If you have more than one configuration, you can switch config files easily using _qkw_ as follows
 
 ```bash
