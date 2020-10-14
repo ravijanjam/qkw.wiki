@@ -15,11 +15,11 @@ label:
 myscript.help
 
 value:
--option-1 A,B,C 
-this option is used to process ...
+   -option-1 A,B,C 
+   this option is used to process ...
 
--options-2 O1,O2 -option-3 Z1:string Z2:string
-this option can be used to ...
+   -options-2 O1,O2 -option-3 Z1:string Z2:string
+   this option can be used to ...
 
 expl:
 help for myscript located at
