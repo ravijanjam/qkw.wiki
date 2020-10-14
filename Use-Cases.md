@@ -47,7 +47,7 @@ qkw -gC myscript.help
 
 The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues. In case they are saved elsewhere, a note could be quickly added referring their path. 
 
-Get the template file <a href="#code-tmpl">[ref]</a> and <a href="#code-store">[store]</a> it. 
+Get the template file <a href="#code-tmpl">[ref]</a> and <a href="#code-store">[store]</a> some data like the one below. 
 
 ```
 label:
