@@ -1,0 +1,34 @@
+## Help-Strings | Documenting Code
+
+`help-strings` are equivalent to doc-strings that a programmer writes to provide the end-user/developer details about the code. 
+
+It's hard to remember all the options in a complex script. qkw helps document them like man pages
+
+```bash
+qkw -gettemplate cmd.data
+vi cmd.data
+```
+Add the help strings as follows, given the script name is `myscript` into the template file 
+
+```bash
+
+label:
+myscript.sh
+
+value:
+-option-1 A,B,C 
+this option is used to process ...
+
+-options-2 O1,O2 -option-3 Z1:string Z2:string
+this option can be used to ...
+
+expl:
+help for myscript located at
+/dir/thats/too/far/myscript.sh
+
+```
+Add the info to your script
+```bash
+qkw -C -if cmd.data
+rm cmd.data
+```
