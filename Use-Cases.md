@@ -13,6 +13,7 @@ vi cmd.data
 ```
 Add the help strings as follows, given the script name is `myscript` into the template file. `myscript` could be anything from a compiled binary to high-level script. 
 
+**Example:**
 ```
 label:
 myscript.help
@@ -49,6 +50,7 @@ The execution environment can sometimes be quirky. Saving the stdout/stderr in s
 
 Get the template file <a href="#code-tmpl">[ref]</a> and <a href="#code-store">[store]</a> some data like the one below. 
 
+**Example:**
 ```
 label:
 nvidia.issue.1
