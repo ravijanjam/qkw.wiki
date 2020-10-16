@@ -41,6 +41,14 @@ To retrieve the data i.e. read the help-string
 ```bash
 qkw -gC myscript.help
 ```
+would retrieve 
+```
+   -option-1 A,B,C 
+   this option is used to process ...
+
+   -options-2 O1,O2 -option-3 Z1:string Z2:string
+   this option can be used to ...
+```
 
 <br>
 
