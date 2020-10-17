@@ -36,6 +36,8 @@ The insert table is the one actively edited whenever information is added. The r
 
 A temporary config file can also be provided via CLI switches which helps play with a new set of tables. This is a _fixed-option_, where the string `setcfg` is provided as it is. 
 
+Note that `QKW_CONFIG` environment variable is overridden when this switch is used. When not used the default set one works
+
 ```bash
 qkw -setcfg <path/to/another/configfile> <OTHER-QKW-OPTION_SWITCHES>
 ```
