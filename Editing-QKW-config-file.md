@@ -32,7 +32,18 @@ The insert table is the one actively edited whenever information is added. The r
 
 <hr>
 
-### Switch Config Files
+### Switch Config Files - Method 1
+
+A temporary config file can also be provided via CLI switches which helps play with a new set of tables. This is a _fixed-option_, where the string `setcfg` is provided as it is. 
+
+```bash
+qkw -setcfg <path/to/another/configfile> <OTHER-QKW-OPTION_SWITCHES>
+```
+
+
+<hr>
+
+### Switch Config Files - Method 2
 
 If you have more than one configuration, you can switch config files easily using _qkw_ as follows
 
