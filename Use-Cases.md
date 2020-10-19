@@ -57,7 +57,7 @@ or if you choose, put `helpstr(){qkw -tbl help -gC $1}` in bashrc and source it.
 
 ## Store `stdout`/`stderr` snapshots
 
-The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues. In case they are saved elsewhere, a note could be quickly added referring their path. 
+The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues in future and focus on something else. In case they are saved elsewhere, assuming the data is too much to store in the _value_ column, a note could be quickly added referring their path. 
 
 Get the template file <a href="#code-tmpl">[ref]</a> and <a href="#code-store">[store]</a> some data like the one below. 
 
