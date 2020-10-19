@@ -61,7 +61,9 @@ and source it. The functionality remains identical by just calling `helpstr mysc
 
 ## Store `stdout`/`stderr` snapshots
 
-The execution environment can sometimes be quirky. Saving the stdout/stderr in separate files can be tedious. If they happen to be not very long, then storing them in the cmd tables could help diagnose the issues in future and focus on something else. In case of too much o data for _value_ column, a note could be quickly added referring their path instead. 
+The execution environment can sometimes be quirky at times, and saving the stdout/stderr in separate files can be tedious. It might often be required to save the application/environment execution state logs for the future. 
+
+If they happen to be not very long, then storing them in the cmd tables would provide the user with a searchable log. In case of too much data for _value_ column, a note could be quickly added referring their path instead. 
 
 Get the template file <a href="#code-tmpl">[ref]</a> and <a href="#code-store">[store]</a> some data like the one below. 
 
