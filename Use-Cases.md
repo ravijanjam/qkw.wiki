@@ -11,7 +11,7 @@ Get the empty template file
 qkw -gettemplate cmd.data
 vi cmd.data
 ```
-Add the help strings as follows, given the script name is `myscript` into the template file. `myscript` could be anything from a compiled binary to high-level script. 
+Add the help strings as follows for script named `myscript` into the template file. `myscript` could be anything from a compiled binary to high-level script. 
 
 **Example:**
 ```
