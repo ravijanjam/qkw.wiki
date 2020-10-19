@@ -51,6 +51,8 @@ would retrieve
    this option can be used to ...
 ```
 
+or if you choose, put `helpstr(){qkw -tbl help -gC $1}` in bashrc and source it. The functionality remains identical by just calling `myhelpstr myscript.help`. In this example, the information is read from a table named _help_ This way organization and maintenance of help-strings would become easier. 
+
 <br>
 
 ## Store `stdout`/`stderr` snapshots
