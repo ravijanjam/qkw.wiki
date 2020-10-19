@@ -29,6 +29,7 @@ expl:
 help for myscript located at
 /dir/thats/too/far/myscript.sh
 
+---
 ```
 <a id="code-store"></a>
 Add the info to your script 
