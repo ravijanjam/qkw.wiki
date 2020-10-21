@@ -25,11 +25,12 @@ Get the list of all the added tags
 ```bash
 qkw -lDA 
 ```
+```
 abc:a/b/c/d
 dfh.z:/d/f/h/x/y/z/
 dfh.u:/d/f/h/x/y/z/v/w/u/
 ```
-```
+
 
 Put the macro in your bashrc or it's equivalent, and source it 
 ```bash
