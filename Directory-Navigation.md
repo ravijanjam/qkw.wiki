@@ -2,7 +2,7 @@ The _dir_ tables are useful for directory level operations.
 
 Create a _dir_ table 
 ```bash
-qkw -D -cT mydir
+qkw -D -cT dtable_name
 ```
 
 Add this table to your dir insert table in the configuration file
