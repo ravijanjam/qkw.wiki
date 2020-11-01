@@ -68,7 +68,7 @@ Enabling/disabling the function "myfunc"
 # enable
 rfs myfunc.enable
 
-# Using myfunc like it's a native application
+# Using myfunc from the terminal, like a native application
 myfunc <option-1> <option-2>
 
 # disable
