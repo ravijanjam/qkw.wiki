@@ -17,24 +17,23 @@ qkw -gettemplate cmdinput.data
 
 **Enable** template followed by **Disable** template. The _expl_ column helps understand how to use the script and any other information. 
 ```
-label:
-myfunc.enable
-
 value:
 path=/this/is/very/far/dir;
 source $path/script.sh;
 
 expl:
-enable the function "myfunc" globally from the terminal
+enable the function "myfunc" globally 
 
-Note
-- myfunc: makes use of f1,f2 with two arguments
+Usage:
+ -----------------------------
+  myfunc <option-1> <option-2>
+ -----------------------------
 
-Warning 
-- don't use when in a specific directory
+Note:
+  - myfunc: makes use of f1,f2 with two arguments
 
-Usage
-- myfunc <option-1> <option-2>
+Warning:
+  - dont use when in a specific directory
 
 ---
 
@@ -45,7 +44,6 @@ value:
 unset myfunc;
 
 expl:
-
 disable my func, as sourced from
 path=/this/is/very/far/dir
 
@@ -62,6 +60,8 @@ To see what's added, _search_ for it
 ```bash
 qkw -sC myfunc
 ```
+The output should look something like this 
+![](https://github.com/ravijanjam/qkw/blob/master/docs/img-1.png)
 
 Enabling/disabling the function "myfunc"
 ```bash
