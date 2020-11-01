@@ -61,7 +61,7 @@ To see what's added, _search_ for it
 qkw -sC myfunc
 ```
 The output should look something like this 
-![](https://github.com/ravijanjam/qkw/blob/master/docs/img-1.png)
+![](https://github.com/ravijanjam/qkw/blob/master/docs/img-1.png =100x100)
 
 Enabling/disabling the function "myfunc"
 ```bash
