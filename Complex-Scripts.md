@@ -15,7 +15,8 @@ Get the template file to add the data
 qkw -gettemplate cmdinput.data
 ```
 
-```bash
+_Enable_ template followed by _Disable_ template
+```
 label:
 myfunc.enable
 
@@ -47,7 +48,6 @@ expl:
 
 disable my func, as sourced from
 path=/this/is/very/far/dir
-
 
 ---
 
