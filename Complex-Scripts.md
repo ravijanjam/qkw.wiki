@@ -15,7 +15,7 @@ Get the template file to add the data
 qkw -gettemplate cmdinput.data
 ```
 
-_Enable_ template followed by _Disable_ template
+**Enable** template followed by **Disable** template. The _expl_ column helps understand how to use the script and any other information. 
 ```
 label:
 myfunc.enable
