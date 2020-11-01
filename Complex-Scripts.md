@@ -2,7 +2,7 @@ The `C table`, also called as **command table**, helps with script/programmable 
 
 The same method becomes applicable if the user prefers to use with a different application instead of a _shell script_. 
 
-In case of complex scripts spanning multiple lines or perhaps a set of highly dependent functions, it is cumbersome in adding data into the table. Instead, following the steps listed below can be very efficient in enabling/disabling a specific function(s). 
+In case of complex scripts spanning multiple lines or perhaps a set of highly dependent functions, it is cumbersome to add data into the table. Instead, following the steps listed below can be very efficient in enabling/disabling a specific function(s). 
 
 * **source** : makes the script executable
 * **unset** : disables the function
