@@ -20,16 +20,16 @@ qkw -gettemplate kubernetes.data
 
 ```
 
-Adding _Kubernetes_ specific commands, official cheatsheet [[url]](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
-A couple of commands are added
+Open the `kubernetes.data` with your favorite editor and start adding _Kubernetes_ specific commands: official cheatsheet [[url]](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+
 ```
 label:
 kbl.C1
 
 value:
-kubectl logs -l name=L1 -c C1
-kubectl logs -l name=L2 -c C1
-kubectl logs -l name=L2 -c C2
+kubectl logs -l name=L1 -c C1; 
+kubectl logs -l name=L2 -c C1;
+kubectl logs -l name=L2 -c C2;
 
 expl:
 dump logs from container C1
@@ -37,5 +37,14 @@ dump logs from container C1
 ---
 
 ```
+
+```bash
+# Insert the data
+qkw -C -if kubernetes.data
+
+# Start using the tags
+rfs kbl.C1
+```
+
 
 `WORK_IN_PROGRESS`
