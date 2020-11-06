@@ -4,4 +4,38 @@ Consider two backend applications:
 
 * kubernetes
 
+
+```bash
+# Create a table named _cheatsheet_
+qkw -C -cT cheatsheet
+
+# Add the table to the default config file
+qkw -getconfig 
+
+# or create a custom config file
+qkw -setconfig <config>
+
+# get the template file
+qkw -gettemplate kubernetes.data
+
+```
+
+Adding _Kubernetes_ specific commands, official cheatsheet [[url]](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+A couple of commands are added
+```
+label:
+kbl.C1
+
+value:
+kubectl logs -l name=L1 -c C1
+kubectl logs -l name=L2 -c C1
+kubectl logs -l name=L2 -c C2
+
+expl:
+dump logs from container C1
+
+---
+
+```
+
 `WORK_IN_PROGRESS`
