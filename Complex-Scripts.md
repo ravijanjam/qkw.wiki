@@ -4,8 +4,8 @@ The same method becomes applicable if the user prefers to use with a different a
 
 In case of complex scripts spanning multiple lines or perhaps a set of highly dependent functions, it is cumbersome to add data into the table. Instead, following the steps listed below can be very efficient in enabling/disabling a specific function(s). 
 
-* **source** : makes the script executable
-* **unset** : disables the function
+* **source** : makes the script accessible globally
+* **unset** : disables the function globally
 
 The above functions are usually part of _core utils_. 
 
