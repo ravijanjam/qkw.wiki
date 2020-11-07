@@ -1,6 +1,8 @@
 **Use tags/labels to simplify navigation; store, retrieve, and search formatted data for an application** 
 
-_What to do with the data is purely arbitrary and is left to one's imagination_. The data could be 
+_What to do with the data is purely arbitrary and is left to one's imagination_. 
+
+The data could be 
 
 * code
 * notes
