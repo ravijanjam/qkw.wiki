@@ -10,10 +10,10 @@ Consider two backend applications:
 qkw -C -cT cheatsheet
 
 # Add the table to the default config file
-qkw -getconfig 
+qkw -getcfg
 
 # or create a custom config file
-qkw -setconfig <config>
+qkw -setcfg <config>
 
 # get the template file
 qkw -gettemplate kubernetes.data
