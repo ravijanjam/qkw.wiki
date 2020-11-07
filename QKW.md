@@ -1,4 +1,4 @@
-Use tags/labels to simplify navigation and store, retrieve, and search formatted data for an application in a database. 
+**Use tags/labels to simplify navigation; store, retrieve, and search formatted data for an application** 
 
 _What to do with the data is purely arbitrary and is left to one's imagination_. The biggest advantage of having formatted data implies, it can be passed to macros or other applications to perform a complex operations with a single unique tag/label. 
 
