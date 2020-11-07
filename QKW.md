@@ -3,8 +3,9 @@
 _What to do with the data is purely arbitrary and is left to one's imagination_. The data could be 
 
 * code
+* notes
 * help-strings
-* clipboard
+* long-lasting clipboard
 * etc
 
 The biggest advantage of having formatted data implies, it can be passed to macros or other applications to perform complex operations with a unique tag/label. 
