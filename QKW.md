@@ -1,6 +1,13 @@
 **Use tags/labels to simplify navigation; store, retrieve, and search formatted data for an application** 
 
-_What to do with the data is purely arbitrary and is left to one's imagination_. The biggest advantage of having formatted data implies, it can be passed to macros or other applications to perform complex operations with a unique tag/label. 
+_What to do with the data is purely arbitrary and is left to one's imagination_. The data could be 
+
+* code
+* help-strings
+* clipboard
+* etc
+
+The biggest advantage of having formatted data implies, it can be passed to macros or other applications to perform complex operations with a unique tag/label. 
 
 ```
 macro qkw-tag
