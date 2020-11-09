@@ -25,7 +25,7 @@ Consider for example, the _kubernetes_ commands
 kubectl config view -o jsonpath='{.users[?(@.name == "e2e")].user.password}'
 ```
 
-A user having to type the entire command is quite clumsy. Instead, an alias would do a job fine, and having a system of easy to recall aliases would save a lot of typing, and having to remember. The following two commands easen the burden of : 
+A user having to type the entire command is quite clumsy. Instead, an alias would do a job fine, and having a system of easy to recall aliases and their variations would save a lot of typing, and having to remember. The following two commands easen the burden of : 
 
 * searching what's in an alias
 * getting the help-string 
