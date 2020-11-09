@@ -22,7 +22,15 @@ Most of the modern _backend utilities_ have too many options to play with. On a 
 
 Consider for example, the _kubernetes_ commands 
 ```bash
+# 1
 kubectl config view -o jsonpath='{.users[?(@.name == "e2e")].user.password}'
+
+# 2
+kubectl config view -o jsonpath='{.users[?(@.name == "b2b")].user.password}'
+
+# loading qkw with above commands and assigning aliases
+macro ke.pass # will execute 1
+macro kb.pass # will execute 2
 ```
 
 A user having to type the entire command is quite clumsy. Instead, an alias would do a job fine, and having a system of easy to recall aliases and their variations would save a lot of typing, and having to remember. The following two commands easen the burden of : 
