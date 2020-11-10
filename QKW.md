@@ -29,7 +29,7 @@ kubectl config view -o jsonpath='{.users[?(@.name == "e2e")].user.password}'
 kubectl config view -o jsonpath='{.users[?(@.name == "b2b")].user.password}'
 
 # loading qkw with above commands and assigning aliases
-# the variations are capture in a easy to recall way
+# the variations are easy to recall
 macro ke.pass # will execute 1
 macro kb.pass # will execute 2
 ```
