@@ -55,4 +55,4 @@ Having a system that helps store the content in a searchable format with help-st
 
 _qkw_ helps simplify automation as well. A lot of functionality could be stored in file with almost negligible storage space, and executed in multiple environments without much change.
 
-_A wealth of environment specific functionality could be stored and executed by just copying the database and any binding programs/scripts_
+_A wealth of environment specific functionality could be stored and executed by just copying the database and any binding programs/scripts to the new location_
