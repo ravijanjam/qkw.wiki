@@ -49,7 +49,7 @@ qkw -sC <string>
 macro tag <options>
 ```
 
-**qkw** helps with _note-taking functional blocks of code_, so that programmer can save things that were discovered when inspiration strikes and retrieve it in the future,and especially during the rapid-prototyping phase. 
+**qkw** helps with _note-taking functional blocks of code_, so that programmer can save things that were discovered when inspiration strikes and retrieve it in the future, and especially during the _**rapid-prototyping phase**_. 
 
 Having a system that helps store the content in a searchable format with help-strings would ensure the programmer is not loosing the time spent on discovering the pieces that are useful. 
 
