@@ -1,6 +1,6 @@
 **Use tags/labels to simplify navigation; store, retrieve, and search formatted data for an application** 
 
->_With respect to binding tagged data to an application is purely arbitrary and is left to one's imagination_ 
+>_The application to which tagged data is to be passed to is purely arbitrary and is left to ones imagination_ 
 
 The data could be 
 
