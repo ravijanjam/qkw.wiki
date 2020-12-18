@@ -19,7 +19,7 @@ As an example, consider `ls -ltrh` which is tagged with the following `ls.1`, an
 ```bash
 runme ls.1 /some/dir
 ```
-would get the job done. While this is a trivial example, complex CLI commands from applications like docker, kubernetes, kafka, etc help simplify the workflows greatly. 
+would get the job done. While this is a trivial example, applying the same approach quoted above to complex CLI commands to applications like docker, kubernetes, kafka, etc helps simplify the workflows significantly.
 
 **Note** : Since the options are to be a the very end, one of the ways to make this possible with commands having options in between is to have a script written as a function. 
 
