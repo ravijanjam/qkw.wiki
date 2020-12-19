@@ -21,7 +21,7 @@ runme ls.1 /some/dir
 ```
 would get the job done. While this is a trivial example, applying the same approach quoted above to complex CLI commands to applications like docker, kubernetes, kafka, etc helps simplify the workflows significantly.
 
-**Note** : Since the options are to be a the very end, one of the ways to make this possible with commands having options in between is to have a script written as a function. 
+**Note** : Since the options are to be a the very end, one of the ways to make this possible is to have a script written as a function which in turn reads the options. 
 
 Eg:
 ```bash
