@@ -18,7 +18,7 @@ macro qkw-tag <options>
 
 While software manual pages have a lot of content, often times, a small subset of options is all that an end user needs on a daily basis. This is particularly true with scripting and programming where a set of structured block of code is to be saved along with a help-string. In the software domain, help-strings are really the key to recall what the block of code does saving a lot of time invested in discovering something that works. 
 
-Most of the modern _backend utilities_ have too many options to play with. On a daily basis end-user only might need only a fixed set of options with minimal number of variables. Hence, having a system that just lets you do that with a tag could be immensely useful. 
+Most of the modern _backend utilities_ have too many options to play with. On a daily basis end-user might need only a fixed set of options with minimal number of variables. Hence, having a system that just lets you do that with a tag could be immensely useful. 
 
 Consider for example, the _kubernetes_ commands 
 ```bash
