@@ -2,12 +2,17 @@
 
 >_The application to which tagged data is to be passed to is purely arbitrary and is left to ones imagination_ 
 
-The data could be 
+The _data_ could be 
 
 * code
 * notes
 * help-strings
 * long-lasting clipboard
+* etc
+
+and the _labels_ could be easy to recall, without any restriction to what characters are allowed. 
+* `@w`, if the user likes to store URLS
+* `m.1`, for a version of something
 * etc
 
 The biggest advantage of having formatted data implies, it can be passed to macros or other applications to perform complex operations with a unique tag/label. 
