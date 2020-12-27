@@ -21,7 +21,7 @@ runme ls.1 /some/dir
 ```
 would get the job done. While this is a trivial example, applying the same approach quoted above to complex CLI commands to applications like docker, kubernetes, kafka, etc helps simplify the workflows significantly.
 
-## Pushing in-between CLI options to the far right
+## Pushing _in-between CLI options to the far right_
 Since the _additional positional arguments_ are to be at the very end when using the macro, for the case when options are in between, one of the ways to make this possible is to have a script written as a function which in turn reads the options as if they are _positional arguments_. 
 
 Eg:
