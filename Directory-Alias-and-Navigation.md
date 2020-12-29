@@ -5,7 +5,7 @@ Create a _dir_ table
 qkw -D -cT dtable_name
 ```
 
-Add this table to your dir insert table in the configuration file
+Add this table to your _dir insert table_ in the configuration file
 ```bash
 qkw -cfgfile
 ```
