@@ -10,7 +10,7 @@ The _data_ could be
 * long-lasting clipboard
 * etc
 
-and the _labels_ could be easy to recall, without any restriction to what characters are allowed. 
+and the _labels_ could be anything that's easy to recall, without any restriction to the characters that are allowed. 
 * `@w`, if the user likes to store URLS
 * `m.1,m.2,...`, for a version of something
 * etc
