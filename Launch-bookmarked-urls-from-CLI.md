@@ -5,7 +5,7 @@ Create a table named _myurls_
 qkw -C -cT myurls
 ```
 
-Sore the URLs them in the table _myurls_. Note that, this table is not added to configuration file
+Store the URLs them in the table _myurls_. Note that, this table is not added to configuration file
 ```bash
 qkw -tbl myurls -iC gg:"www.google.com"
 qkw -tbl myurls -iC ys1:"https://youtu.be/q0hyYWKXF0Q"
