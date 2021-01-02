@@ -39,4 +39,5 @@ While most browsers have the bookmark feature that could be used as well, the pr
                            
                            
                            
-<span style="background-color:Tomato;">Lorem ipsum...</span>
+<span style="background-color:blue;">Lorem ipsum...</span>
+<p style="color:MediumSeaGreen;">Ut wisi enim...</p>
