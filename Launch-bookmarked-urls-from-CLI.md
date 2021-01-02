@@ -1,5 +1,3 @@
-## Launch bookmarked URL from CLI
-
 Bookmarks are stored in a separate table which could be passed to a macro to launch the browser of choice. Follow the steps below 
 
 Create a table named _myurls_
