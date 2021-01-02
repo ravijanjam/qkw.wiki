@@ -39,3 +39,4 @@ While most browsers have the bookmark feature that could be used as well, the pr
                            
                            
                            
+<s style="background-color:Tomato;">Lorem ipsum...</s>
