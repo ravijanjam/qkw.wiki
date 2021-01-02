@@ -1,4 +1,4 @@
-Bookmarks are stored in a separate table which could be passed to a macro to launch the browser of choice. Follow the steps below 
+Bookmarks are stored in a separate table which could be passed to a macro to launch from the user's browser of choice. Follow the steps below 
 
 Create a table named _myurls_
 ```bash
