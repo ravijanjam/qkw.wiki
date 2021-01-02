@@ -34,8 +34,4 @@ Eg:
 localhost:2021/x/y/z, may be a url that's used for testing some application or REST API endpoints
 ```
 
-While most browsers have the bookmark feature that could be used as well, the proposed method is yet another way to launch from CLI.
- 
-                           
-                           
-                           <span style="color:blue">some *blue* text</span>.
+While most browsers have the bookmark feature that could be used as well, the proposed method is yet another way to launch from CLI.                                                      
