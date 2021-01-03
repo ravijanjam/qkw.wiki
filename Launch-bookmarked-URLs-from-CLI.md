@@ -13,7 +13,7 @@ qkw -tbl myurls -iC gi:"images.google.com"
 qkw -tbl myurls -iC gn:"news.google.com"
 ```
 
-Add a shell macro to _~/.bashrc_ launch and source it
+Add a shell macro to _~/.bashrc_ for launching
 ```bash
 cf(){
   google-chrome  `qkw -tbl myurls -gC $1` &
