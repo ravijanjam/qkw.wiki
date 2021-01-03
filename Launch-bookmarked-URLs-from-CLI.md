@@ -31,7 +31,7 @@ cf gi
 In case a user has custom server sessions with environment specific URLs, this approach helps store your tags in the appropriate tables without having to bind them to the operating system specific browser while simultaneously offering the ability to search.
 Eg:
 ```
-localhost:2021/x/y/z, may be a url that's used for testing some application or REST API endpoints
+localhost:2021/x/y/z, may be a url that's used for testing some application, REST API endpoints or applications like jupyter notebooks 
 ```
 
-While most browsers have the bookmark feature that could be used as well, the proposed method is yet another way to launch from CLI. For other browsers like firefox, mozilla, etc please look into the appropriate docs.                                                     
+While most browsers have the in built bookmark feature, the proposed method is yet another way to launch from CLI. For other browsers like firefox, mozilla, etc please look into the appropriate docs.                                                     
