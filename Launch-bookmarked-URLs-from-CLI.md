@@ -1,4 +1,4 @@
-Bookmarks are stored in a separate table which could be passed to a macro to launch from the user's browser of choice. Follow the steps below 
+Store bookmarks which could be passed to a macro to launch from the user's browser of choice. Follow the steps below for `google chrome`:
 
 Create a table named _myurls_
 ```bash
@@ -34,4 +34,4 @@ Eg:
 localhost:2021/x/y/z, may be a url that's used for testing some application or REST API endpoints
 ```
 
-While most browsers have the bookmark feature that could be used as well, the proposed method is yet another way to launch from CLI.                                                      
+While most browsers have the bookmark feature that could be used as well, the proposed method is yet another way to launch from CLI. For other browsers like firefox, mozilla, etc please look into the appropriate docs.                                                     
