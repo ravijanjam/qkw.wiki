@@ -29,9 +29,16 @@ cf gn
 cf gi
 ```                           
 In case a user has custom server sessions with environment specific URLs, this approach helps store your tags in the appropriate tables without having to bind them to the operating system specific browser while simultaneously offering the ability to search.
+
+This approach helps with launching bookmarks from CLI
+* Regular URLs
+* REST API endpoints
+* launching environment specific `URLS:port`, say jupyter notebooks
+* etc
+
 Eg:
 ```
-localhost:2021/x/y/z, may be a url that's used for testing some application, REST API endpoints or applications like jupyter notebooks 
+localhost:2021/x/y/z
 ```
 
-While most browsers have the in built bookmark feature, the proposed method is yet another way to launch from CLI. For other browsers like firefox, mozilla, etc please look into the appropriate docs.                                                     
+While most browsers have the in-built bookmark feature, this method is yet another way to launch from CLI. For other browsers like firefox, mozilla, etc please look into the appropriate docs to bind the browser binary with qkw data.                                                     
