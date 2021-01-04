@@ -2,7 +2,7 @@
 
 `help-strings` are equivalent to doc-strings that a programmer writes to provide the end-user/developer details about the code. 
 
-It's hard to remember all the options for code especially during development phase. **qkw** helps document them like man pages for any application or content. 
+It's hard to remember all the options for code especially during development phase. **qkw** helps document them like man pages for any application/command.
 
 <a id="code-tmpl"></a>
 Get the empty template file 
