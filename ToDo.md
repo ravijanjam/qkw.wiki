@@ -1,3 +1,5 @@
+* `06-10-2021_02` : Separate out lists of accessible/inaccessible directories `qkw -cDA`
+
 * `06-10-2021_01` : Entries per table, and a better message `qkw -lTA`, also remove redundancy
 
 
