@@ -1,3 +1,9 @@
+* `13-12-2023_03` : Synchronizing the sqlite file storing data on different machines for increasing the portability
+
+* `13-12-2023_02` : Creating an _apt_ or _yum_ based installable out of this library
+
+* `13-12-2023_01` : Creating a Dockerfile for building qkw on different machines
+
 * `02-11-2022_01` : Navigate beyond what aliasing offers
 
 Eg:
